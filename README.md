@@ -1,87 +1,44 @@
-# Sales-Data-Analysis-Dashboard
-# 📊 Sales Data Analysis Dashboard – Power BI Project
+# Power BI Sales Analysis Dashboard
 
-This project is an interactive **Sales Dashboard** built using **Power BI** and **Excel**. It provides a comprehensive view of sales performance across different dimensions such as managers, employees, products, customer types, channels, and time periods.
+An interactive business intelligence project built in Power BI to explore sales performance across customers, products, employees, channels, locations, and time periods.
 
-This project was created to develop and demonstrate skills in data analysis, reporting, and interactive visualization. It reflects the ability to build insightful dashboards that support data-driven decision-making.
+![Sales dashboard preview](dashboard_screenshot.png)
 
----
+## Business objective
 
-## 📝 Project Description
+Turn multi-dimensional sales data into an interactive dashboard that makes performance trends, customer behavior, and product results easier to explore and communicate.
 
-This dashboard allows users to analyze sales data from multiple angles using dynamic filters. It supports decision-making by offering clear visuals, KPIs, and insights into customer behavior and product performance.
+## Analysis highlights
 
----
+- Sales trends by year, quarter, and month
+- Performance by manager and employee
+- Product category and top-selling product analysis
+- Online vs. store channel comparison
+- Customer type, gender, and satisfaction analysis
+- Geographic sales view by city
+- Interactive slicers for focused analysis
 
-## 📁 Project Contents
+## Tools and skills
 
-- `Sales-Data-Analysis-Dashboard.xlsx` – Excel file containing the raw sales data.
-- `Sales-Data-Analysis-Dashboard.pbix` – Power BI report with fully interactive dashboards.
-- `README.md` – This file.
+- Power BI Desktop
+- DAX measures and KPI calculations
+- Data modeling
+- Interactive filtering and slicers
+- Data visualization and business reporting
 
----
+## Files
 
-## 🛠️ Tools Used
+- `Sales Data Analysis Dashboard.pbix` — interactive Power BI report
+- `dashboard_screenshot.png` — dashboard preview
 
-- Microsoft Excel (for raw data)
-- Power BI Desktop (for data modeling and visualization)
-- DAX (for KPIs and calculations)
+## How to explore
 
----
+Download the `.pbix` file and open it in Power BI Desktop. Use the slicers and report visuals to explore sales performance from different business perspectives.
 
-## 🔍 Key Features
+## Project note
 
-- Filter and analyze sales by:
-  - **Manager Name**
-  - **Employee Name**
-  - **Product Category**
-  - **Year** *(from 2020 onward)*
-  - **Quarter**
-  - **Month**
-- Explore sales by:
-  - **Channel** (Online vs Store)
-  - **Customer Type** (Loyal, Retail, New)
-  - **Customer Gender**
-  - **City** (Map-based view)
-- View trends and KPIs:
-  - Monthly sales trends
-  - Top-selling products
-  - Top customers
-  - Customer satisfaction levels
+This portfolio project uses practice/sample data and was created to demonstrate business intelligence, data analysis, and dashboard design skills.
 
----
+## Author
 
-## ▶️ How to Use
-
-1. Open the `.pbix` file using Power BI Desktop.
-2. Use the dashboard slicers (filters) to explore data.
-3. Analyze sales performance and customer behavior.
-4. Extend or customize the dashboard as needed.
-
----
-
-## 🧾 Notes
-
-- The data in this project is for **learning and practice purposes** only.
-- This project demonstrates skills in data analysis, reporting, and dashboard design using Power BI and Excel.
-- Feel free to fork, clone, or build upon this project for your own learning or portfolio.
-
----
-
-## 🖼️ Dashboard Preview
-
-![Sales Dashboard](./Screenshot%202025-09-29%20223618.png)
-
----
-
-## 👨‍💻 Developed By
-
-This project was developed as part of a personal initiative to enhance skills in business intelligence, Power BI, and data storytelling.
-
----
-## 🖼️ Dashboard Screenshot
-
-![Dashboard Screenshot](./dashboard_screenshot.png)
-
-
-
+Raneem Alzahrani · [LinkedIn](https://www.linkedin.com/in/raneem-alzhrani-/) · [Portfolio](https://sites.google.com/view/raneemalzahrany/home)
