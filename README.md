@@ -1,44 +1,41 @@
 # Power BI Sales Analysis Dashboard
 
-An interactive business intelligence project built in Power BI to explore sales performance across customers, products, employees, channels, locations, and time periods.
+Interactive Power BI portfolio project for exploring sales performance across time, products, customers, employees, channels, and locations.
 
-![Sales dashboard preview](dashboard_screenshot.png)
+![Dashboard preview](dashboard_screenshot.png)
 
-## Business objective
+## Project Overview
 
-Turn multi-dimensional sales data into an interactive dashboard that makes performance trends, customer behavior, and product results easier to explore and communicate.
+The dashboard turns multi-dimensional sales data into a clear business reporting experience designed for quick performance review and drill-down analysis.
 
-## Analysis highlights
+## Key Analysis Areas
 
 - Sales trends by year, quarter, and month
-- Performance by manager and employee
-- Product category and top-selling product analysis
+- Manager and employee performance
+- Product-category and top-product analysis
 - Online vs. store channel comparison
 - Customer type, gender, and satisfaction analysis
-- Geographic sales view by city
-- Interactive slicers for focused analysis
+- Geographic performance by city
+- Interactive slicers for focused exploration
 
-## Tools and skills
+## Tools & Skills
 
-- Power BI Desktop
-- DAX measures and KPI calculations
-- Data modeling
-- Interactive filtering and slicers
-- Data visualization and business reporting
+**Power BI Desktop** · **DAX** · **Data Modeling** · **KPI Design** · **Interactive Filtering** · **Data Visualization** · **Business Reporting**
 
-## Files
+## Repository Files
 
 - `Sales Data Analysis Dashboard.pbix` — interactive Power BI report
 - `dashboard_screenshot.png` — dashboard preview
 
-## How to explore
+## How to Explore
 
-Download the `.pbix` file and open it in Power BI Desktop. Use the slicers and report visuals to explore sales performance from different business perspectives.
+Download the `.pbix` file and open it in Power BI Desktop. Use the report slicers and visuals to explore performance from different business perspectives.
 
-## Project note
+## Portfolio Note
 
-This portfolio project uses practice/sample data and was created to demonstrate business intelligence, data analysis, and dashboard design skills.
+This project uses practice/sample data and was developed to demonstrate practical business intelligence, data analysis, and dashboard-design skills.
 
 ## Author
 
-Raneem Alzahrani · [LinkedIn](https://www.linkedin.com/in/raneem-alzhrani-/) · [Portfolio](https://sites.google.com/view/raneemalzahrany/home)
+**Raneem Alzahrani**  
+[LinkedIn](https://www.linkedin.com/in/raneem-alzhrani-/) · [Portfolio](https://sites.google.com/view/raneemalzahrany/home) · [GitHub](https://github.com/Raneem6)
