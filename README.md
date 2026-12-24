@@ -38,4 +38,4 @@ This project uses practice/sample data and was developed to demonstrate practica
 ## Author
 
 **Raneem Alzahrani**  
-[LinkedIn](https://www.linkedin.com/in/raneem-alzhrani-/) · [Portfolio](https://sites.google.com/view/raneemalzahrany/home) · [GitHub](https://github.com/Raneem6)
+[LinkedIn](https://www.linkedin.com/in/raneem-alzhrani-/) · [Portfolio](https://raneem-career-portfolio.raneem7788.chatgpt.site/) · [GitHub](https://github.com/Raneem6)
